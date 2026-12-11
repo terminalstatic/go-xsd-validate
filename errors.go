@@ -20,7 +20,7 @@ func (e errorMessage) Error() string {
 	return e.String()
 }
 
-// Libxml2Error is returned when a Libxm2 initialization error occured.
+// Libxml2Error is returned when a Libxm2 initialization error occurred.
 type Libxml2Error struct {
 	errorMessage
 }
